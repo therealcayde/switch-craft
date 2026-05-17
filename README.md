@@ -105,7 +105,7 @@ If something here is wrong, incomplete, or you want to talk payment systems:
 
 **Krishna Prasad**  
 📧 krishnaprasadr197@gmail.com  
-🌐 *(portfolio link)*
+🌐 https://therealcayde.github.io/
 
 ---
 
